@@ -20,3 +20,7 @@ This file shall exist in the root folder and it is expected to contain the main 
 ## Packages
 
 Packages allows the user to structure the code however needed. The too old `src <-> include` separation is removed, as it tends to become painful having the interfaces separated from the code. Instead, source code and header files are stored next to each other, creating a proper structure for packages.
+
+## Tests
+
+When testing, CPM will find for files matching the `test_*.cpp` pattern and will consider them as test suites. Each test suite will be compiled separately as a binary application and run. CPM leaves the choice of the testing framework to the developer.
