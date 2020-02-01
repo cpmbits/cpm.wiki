@@ -17,14 +17,14 @@
       "type": "array",
       "items": {
           "$ref": "#/definitions/Package"
-      }
+      },
       "description": "The list of packages defined for the project.",
     },
     "plugins": {
       "type": "array",
       "items": {
           "$ref": "#/definitions/Plugin"
-      }
+      },
       "description": "The list of packages defined for the project.",
     }
   }
@@ -42,7 +42,7 @@
         "version": {
           "type": "string,
           "example": "1.0",
-        },
+        }
       }
     }
   }
