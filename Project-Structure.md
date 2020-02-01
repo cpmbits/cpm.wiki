@@ -9,14 +9,14 @@ Project/
         code.h
 ```
 
-## `project.yaml`
+## `project.yaml`
 
 The project description is stored in this file following the [CPM project schema](cpm-project-schema). This file contains the description of the project, the packages that compose the source code, the plugins it depends on and the rules for specific targets.
 
-## `main.cpp`
+## `main.cpp`
 
 This file shall exist in the root folder and it is expected to contain the main application function.
 
-## Packages
+## Packages
 
 Packages allows the user to structure the code however needed. The too old `src <-> include` separation is removed, as it tends to become painful having the interfaces separated from the code. Instead, source code and header files are stored next to each other, creating a proper structure for packages.
