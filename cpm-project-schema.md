@@ -27,7 +27,7 @@
       },
       "description": "The list of packages defined for the project.",
     }
-  }
+  },
   "definitions": {
     "Package": {
       "type": "string",
