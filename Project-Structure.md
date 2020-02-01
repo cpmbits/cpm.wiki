@@ -15,7 +15,7 @@ The project description is stored in this file following the [CPM project schema
 
 ## `main.cpp`
 
-This file shall exist in the root folder and it is expected to contain the main application function.
+This file shall exist in the root folder and it is expected to contain the `main` function of the application.
 
 ## Packages
 
