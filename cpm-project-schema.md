@@ -36,11 +36,11 @@
       "type": "object",
       "properties": {
         "name": {
-          "type": "string,
+          "type": "string",
           "example": "cest"
         },
         "version": {
-          "type": "string,
+          "type": "string",
           "example": "1.0",
         }
       }
