@@ -1,2 +1,2 @@
 * [Getting Started](Getting-Started)
-* [Project Structure](Project-Structure)
+* [Anatomy of a CPM Project](Anatomy-of-a-CPM-Project)
