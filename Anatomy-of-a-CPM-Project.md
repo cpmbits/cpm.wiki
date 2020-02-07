@@ -15,11 +15,32 @@ The project description is stored in this file following the [CPM project schema
 
 ## `main.cpp`
 
-This file shall exist in the root folder and it is expected to contain the `main` function of the application.
+The `main.cpp` file contains the `main` function of the application.
 
 ## Packages
 
-Packages allows the user to structure the code however needed. The too old `src <-> include` separation is removed, as it tends to become painful having the interfaces separated from the code. Instead, source code and header files are stored next to each other, creating a proper structure for packages.
+Packages allows the user to structure the code however needed. The too old `src <-> include` separation is removed. Instead, source code and header files are stored next to each other, creating a proper structure for packages. A Package in CPM is the root of a set of source files with no particular structure.
+
+Using packages is pretty straightforward. First, package your code however you require:
+
+```
+Project/
+    api/
+        api.cpp
+        api.h
+```
+
+Second, declare the packages in `project.yaml`:
+
+```
+project_name: cpm-hub
+description: CPM Hub open source server for hosting CPM software
+packages:
+  api:
+    cflags: [ -std=c++11 ]
+```
+
+Each entry in `packages` is the path to the package, followed by a dictionary of properties for that package. This section is under development so, for now, only the `cflags` property is implemented. The `cflags` property allows the developer to specify compilation flags for each package. All the files contained 
 
 ## Tests
 
