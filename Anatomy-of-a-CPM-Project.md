@@ -19,7 +19,7 @@ The `main.cpp` file contains the `main` function of the application.
 
 ## Packages
 
-Packages allows the user to structure the code however needed. The too old `src <-> include` separation is removed. Instead, source code and header files are stored next to each other, creating a proper structure for packages. A Package in CPM is the root of a set of source files with no particular structure.
+Packages allows the user to structure the code however needed. The too old `src <-> include` separation is removed. Instead, source code and header files are stored next to each other, creating a proper structure for packages. A _package_ in CPM is the root of a set of source files with no particular structure. The package sources are found recursively from the package root.
 
 Using packages is pretty straightforward. First, package your code however you require:
 
@@ -40,7 +40,7 @@ packages:
     cflags: [ -std=c++11 ]
 ```
 
-Each entry in `packages` is the path to the package, followed by a dictionary of properties for that package. This section is under development so, for now, only the `cflags` property is implemented. The `cflags` property allows the developer to specify compilation flags for each package. All the files contained 
+Each entry in `packages` is the path to the package, followed by a dictionary of properties for that package. This section is under development so, for now, only the `cflags` property is implemented. The `cflags` property allows the developer to specify compilation flags for each package. The properties defined to the package will be applied to all the source files of the package.
 
 ## Tests
 
