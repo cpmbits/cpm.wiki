@@ -42,6 +42,12 @@ packages:
 
 Each entry in `packages` is the path to the package, followed by a dictionary of properties for that package. This section is under development so, for now, only the `cflags` property is implemented. The `cflags` property allows the developer to specify compilation flags for each package. The properties defined to the package will be applied to all the source files of the package.
 
+Once the package has been created, the parent path of the package will be included with '-I' flag. This way, a package like the one declared above can be used with:
+
+```c
+#include <api/api.h>
+```
+
 ## Tests
 
 When testing, CPM will find for files matching the `test_*.cpp` pattern and will consider them as test suites. Each test suite will be compiled separately as a binary application and run. CPM leaves the choice of the testing framework to the developer.
