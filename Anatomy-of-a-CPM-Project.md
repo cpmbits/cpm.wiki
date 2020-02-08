@@ -1,3 +1,5 @@
+This section describes how CPM projects are managed. When in doubt, please refer to [CPM Hub](https://github.com/jorsanpe/cpm-hub) for reference, as CPM Hub is based on CPM.
+
 A CPM project is structured as follows:
 
 ```
