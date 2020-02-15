@@ -9,6 +9,8 @@ Project/
     package/
         code.cpp
         code.h
+    tests/
+        test_suite.cpp
 ```
 
 ## `project.yaml`
