@@ -1,2 +1,4 @@
 * [What is CPM?](What-is-CPM)
-* [User Guide](User-Guide)
+* [Project Structure](Project-Structure)
+* [Command Line](Command-Line)
+* [Plugins Development](Plugin-Development)
