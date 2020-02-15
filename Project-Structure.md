@@ -1,6 +1,7 @@
+
 This section describes how CPM projects are managed. When in doubt, please refer to [CPM Hub](https://github.com/jorsanpe/cpm-hub) for reference, as CPM Hub is based on CPM.
 
-A CPM project is structured as follows:
+CPM projects are structured as follows:
 
 ```
 Project/
@@ -19,7 +20,7 @@ The project description is stored in this file following the [CPM project schema
 
 ## `main.cpp`
 
-The `main.cpp` file contains the `main` function of the application.
+The `main.cpp` file contains the `main` function of the application. This file is required to exist in the project root directory and contain the implementation of the `main` function.
 
 ## Packages
 
