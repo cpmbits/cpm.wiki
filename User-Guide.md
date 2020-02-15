@@ -53,3 +53,9 @@ Once the package has been created, the parent path of the package will be includ
 ## Tests
 
 When testing, CPM will find for files matching the `test_*.cpp` pattern and will consider them as test suites. Each test suite will be compiled separately as a binary application and run. CPM leaves the choice of the testing framework to the developer.
+
+CPM is developed jointly with CPM Hub, which is both the plugins repository and the first CPM project. In turn, CPM Hub is using [Cest](https://github.com/cegonse/cest), so there's good synergy between them. 
+
+## Plugins
+
+Plugins are a major feature of CPM. They allow sharing code similar to what other modern tools are doing like `pip` or `npm`. This feature is currently under development and will be served by CPM Hub instances.
