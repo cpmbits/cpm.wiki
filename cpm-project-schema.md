@@ -18,31 +18,57 @@
       "items": {
           "$ref": "#/definitions/Package"
       },
-      "description": "The list of packages defined for the project.",
+      "description": "The list of packages defined for the project."
     },
     "plugins": {
       "type": "array",
       "items": {
           "$ref": "#/definitions/Plugin"
       },
-      "description": "The list of packages defined for the project.",
+      "description": "The list of packages defined for the project."
+    },
+    "link_options": {
+      "type": "object",
+      "properties": {
+        "libraries": {
+          "$ref": "#/definitions/ListOfString"
+        }
+      }
     }
   },
   "definitions": {
     "Package": {
-      "type": "string",
+      "type": "object",
+      "patternProperties": {
+        "^.*$": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "cflags": {
+                  "$ref": "#/definitions/ListOfString"
+                }
+              }
+            },
+            {"type": "null"}
+          ]
+        },
+        "additionalProperties": false
+      }
     },
     "Plugin": {
       "type": "object",
-      "properties": {
-        "name": {
-          "type": "string",
-          "example": "cest"
+      "patternProperties": {
+        "^.*$": {
+            "type": "string"
         },
-        "version": {
-          "type": "string",
-          "example": "1.0",
-        }
+        "additionalProperties": false
+      }
+    },
+    "ListOfString": {
+      "type": "array",
+      "items": {
+        "type": "string"
       }
     }
   }
