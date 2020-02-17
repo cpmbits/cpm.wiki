@@ -6,6 +6,10 @@ CPM is born as a tool for the modernization of C and C++ based projects. Modern 
 
 Many of the features that are/will be avaiable in CPM come from other more modern languages and frameworks like NPM or Python. CPM will try to close the gap with those modern frameworks and bring that ease of use to C and C++ project.
 
+### Use on any major OS
+
+As this page is being written, CPM has been tested in MAC OS X and Linux. Development on Windows is pending review but it's also a target development platform. Other platforms are not currently considered.
+
 ### Performance
 
 Being compiled languages, C and C++ can provide the best possible performance for a given workload. In some cases, this can allow running heavy loads 
