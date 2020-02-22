@@ -30,7 +30,7 @@ Compile and run project tests. Tests are found recursively starting from the `te
   
 **OPTIONS**
 
-  `<pattern>...` The pattern option allows you to run only the tests contained in the test files that match the pattern. You can specify multiple patterns.
+  `<pattern>...` The pattern option allows you to run only the tests contained in the test files that match the pattern. Multiple patterns can be specified.
 
 ## `clean`
 Clean CPM project. The clean command basically removes the `recipes` directory, effectively removing any CMake recipes built and all compilation caches.
