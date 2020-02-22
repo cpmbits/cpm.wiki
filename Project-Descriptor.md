@@ -12,9 +12,19 @@ This field has currently no practical purpose other than allowing the user to in
 
 ### `packages`
 
-This section contains the list of packages of the project. A `package` in CPM is the root directory of a set of source files. For example, when declaring an `api` package, CPM will recursively search `*.c` and `*.cpp` source files in the directory with that name. 
+This section contains the list of packages of the project. A `package` in CPM is the root directory of a set of source files. For example, when declaring an `api` package, CPM will recursively search `*.c` and `*.cpp` source files in the directory with that name.
 
-#### `packages.{name}.cflags`
+### `packages.{name}`
+
+Each package has to be declared in the `packages` section with the same name as its root folder. For example, for declaring the `api/json` directory as a package, the project descriptor should be:
+
+```
+project_name: SomethingAwesome
+packages:
+    api/json:
+```
+
+### `packages.{name}.cflags`
 
 Packages can be assigned specific compilation flags with the `cflags` property. This allows, among other things, mixing C99 and C++11 code in the same executable.
 
