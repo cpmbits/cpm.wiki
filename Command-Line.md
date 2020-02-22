@@ -39,3 +39,11 @@ SYNOPSIS
 ```bash
   cpm clean
 ```
+
+## `publish`
+Publish a CPM project as a plugin in CPM Hub. The publish command packs the project descriptor and its packages into a `zip` file and then uploads it to the CPM Hub plugin repository. The project descriptor file name is changed in the process from `project.yaml` to `plugin.yaml`.
+
+SYNOPSIS
+```bash
+  cpm publish
+```
