@@ -13,7 +13,7 @@ Create a new CPM project.
 ```
 
 ## `build`
-Build CPM project.
+Build CPM project. The build command creates a CMake recipe in the `recipes/build` directory. It then calls `cmake` and `ninja` to build the project using the same directory for the output files. The output binary will have the same name as the `project_name` field in the project descriptor and it will be placed in the project root directory.
 
 SYNOPSIS
 ```bash
@@ -21,7 +21,7 @@ SYNOPSIS
 ```
 
 ## `test`
-Compile and run project tests. Tests are found recursively starting from the `tests` directory, located in the project root.
+Compile and run project tests. Tests are found recursively starting from the `tests` directory, located in the project root. The tests compilation recipe are placed in the directory `recipes/tests` which is also used during the compilation process. For each test suite found, an executable file with the same name will be built and run.
 
 **SYNOPSIS**
 ```bash
@@ -31,3 +31,11 @@ Compile and run project tests. Tests are found recursively starting from the `te
 **OPTIONS**
 
   `<pattern>...` The pattern option allows you to run only the tests contained in the test files that match the pattern. You can specify multiple patterns.
+
+## `clean`
+Clean CPM project. The clean command basically removes the `recipes` directory, effectively removing any CMake recipes built and all compilation caches.
+
+SYNOPSIS
+```bash
+  cpm clean
+```
