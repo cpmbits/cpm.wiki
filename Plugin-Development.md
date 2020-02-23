@@ -1,0 +1,1 @@
+Plugins are developed just like any other CPM project. 
