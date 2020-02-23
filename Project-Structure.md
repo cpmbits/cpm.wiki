@@ -12,6 +12,11 @@ Project/
         code.h
     tests/
         test_suite.cpp
+    plugins/
+        cest/
+            plugin.yaml
+            cest/
+                cest.h
 ```
 
 ## `project.yaml`
