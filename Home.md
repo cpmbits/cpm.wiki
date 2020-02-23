@@ -2,4 +2,4 @@
 * [Project Structure](Project-Structure)
 * [Command Line](Command-Line)
 * [Project Descriptor](Project-Descriptor)
-* [Plugins Development](Plugin-Development)
+* [Plugin Development](Plugin-Development)
