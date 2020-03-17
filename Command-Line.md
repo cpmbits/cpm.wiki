@@ -4,6 +4,8 @@ The command line is structured around commands, similar to what you can find in 
 $ cpm <action> [options]
 ```
 
+# Built-in Actions
+
 ## `create`
 Create a new CPM project. 
 
@@ -47,3 +49,15 @@ SYNOPSIS
 ```bash
   cpm publish
 ```
+
+## `install`
+Install the latest version of the plugin with the given name. The install command downloads the plugin from CPM Hub and unpacks it into the `plugins` directory. It then modifies the `project.yaml` file to include the plugin and the downloaded version.
+
+**SYNOPSIS**
+```bash
+  cpm install <plugin_name>
+```
+
+# Project Actions
+
+The user can define project specific actions in the project descriptor. This is done through the `actions` section described in the [project descriptor](https://github.com/jorsanpe/cpm/wiki/Project-Descriptor). Actions defined there will appear in the command line.
