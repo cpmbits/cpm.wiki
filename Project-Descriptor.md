@@ -39,7 +39,7 @@ Packages can be assigned specific compilation flags with the `cflags` property. 
 After installing a plugin, CPM will include an entry in the project descriptor with the plugin version. The entries in the `plugins` section will be used to access CPM Hub and download the declared version of each plugin.
 
 ### `link_options`
- `array of string`
+ `object`
 
 This property allows the user to define the link options of the binary.
 
