@@ -18,7 +18,7 @@ This field has currently no practical purpose other than allowing the user to in
 This section contains the list of packages of the project. A `package` in CPM is the root directory of a set of source files. For example, when declaring an `api` package, CPM will recursively search `*.c` and `*.cpp` source files in the directory with that name.
 
 ### `packages.{name}` 
-`string`
+`object`
 
 Each package has to be declared in the `packages` section with the same name as its root folder. For example, for declaring the `api/json` directory as a package, the project descriptor should be:
 
