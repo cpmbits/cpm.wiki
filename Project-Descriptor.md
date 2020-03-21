@@ -2,10 +2,10 @@ The project descriptor is a YAML file with the name `project.yaml` that contains
 
 ## Elements of the project descriptor
 
-### `project_name` 
+### `name` 
 `string`
 
-The project name field is a string identifying the project. The application will be compiled into a binary file with this name. The `project_name` should not contain any spaces.
+The project name field is a string identifying the project. The application will be compiled into a binary file with this name. The `name` should not contain any spaces.
 
 ### `description` 
 `string`
@@ -36,7 +36,7 @@ Packages can be assigned specific compilation flags with the `cflags` property. 
 ### `plugins`
  `object`
 
-After installing a plugin, CPM will include an entry in the project descriptor with the plugin version. The entries in the `plugins` section will be used to access CPM Hub and download the declared version of each plugin.
+This section can be used to declare which version to use for particular plugins. The entries in the `plugins` section will be used to access CPM Hub and download the declared version of each plugin when updating the project.
 
 ### `link_options`
  `object`
