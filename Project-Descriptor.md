@@ -12,6 +12,11 @@ The project name field is a string identifying the project. The application will
 
 This field has currently no practical purpose other than allowing the user to include a larger description of the project.
 
+### `version` 
+`string`
+
+This field is required when the current project is intended to be published in CPM Hub. The version will be used to publish the plugin accordingly. When not present, the `version` field defaults to `"0.1"`.
+
 ### `packages` 
 `object`
 
@@ -76,13 +81,13 @@ packages:
     - infrastructure:
         cflags: [-std=c++11]
 plugins:
-    - cest: "1.0"
-    - mongoose: "6.16"
-    - json: "3.7.3"
-    - fakeit: "2.0.5"
+    - cest: 1.0
+    - mongoose: 6.16
+    - json: 3.7.3
+    - fakeit: 2.0.5
 link_options:
-    libraries: ['pthread']
+    libraries: [pthread]
 actions:
-    deploy: "echo Deploy!"
+    deploy: echo Deploy!
 ```
 
