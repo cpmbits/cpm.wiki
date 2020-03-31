@@ -15,7 +15,7 @@ Create a new CPM project.
 ```
 
 ## `build`
-Build CPM project. The build command creates a CMake recipe in the `recipes/build` directory. It then calls `cmake` and `ninja` to build the project using the same directory for the output files. The output binary will have the same name as the `project_name` field in the project descriptor and it will be placed in the project root directory.
+Build CPM project. The build command creates a CMake recipe in the project root directory. It then calls `cmake` and `ninja` to build the project using the `build` directory for the output files. The output binary will have the same name as the `project_name` field in the project descriptor and it will be placed in the project root directory.
 
 SYNOPSIS
 ```bash
@@ -56,6 +56,14 @@ Install the latest version of the plugin with the given name. The install comman
 **SYNOPSIS**
 ```bash
   cpm install <plugin_name>
+```
+
+## `update`
+This command is useful for integration with some IDEs. It generates the would-be CMake recipe so that the IDE can use it as an input for indexing and any other related functionalities.
+
+**SYNOPSIS**
+```bash
+  cpm update
 ```
 
 # Project Actions
