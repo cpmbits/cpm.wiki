@@ -43,6 +43,11 @@ Packages can be assigned specific compilation flags with the `cflags` property. 
 
 This section can be used to declare which version to use for particular plugins. The entries in the `plugins` section will be used to access CPM Hub and download the declared version of each plugin when updating the project.
 
+### `compile_flags`
+ `array of string`
+
+This property allows the user to configure the global compilation options. This flags will only apply to the project sources.
+
 ### `link_options`
  `object`
 
