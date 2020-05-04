@@ -14,10 +14,18 @@ Create a new CPM project.
   cpm create <project_name>
 ```
 
+## `init`
+Initialize the current directory as a new CPM project.
+
+**SYNOPSIS**
+```bash
+  cpm init <project_name>
+```
+
 ## `build`
 Build CPM project. The build command creates a CMake recipe in the project root directory. It then calls `cmake` and `ninja` to build the project using the `build` directory for the output files. The output binary will have the same name as the `project_name` field in the project descriptor and it will be placed in the project root directory.
 
-SYNOPSIS
+**SYNOPSIS**
 ```bash
   cpm build
 ```
@@ -37,7 +45,7 @@ Compile and run project tests. Tests are found recursively starting from the `te
 ## `clean`
 Clean CPM project. The clean command basically removes the `recipes` directory, effectively removing any CMake recipes built and all compilation caches.
 
-SYNOPSIS
+**SYNOPSIS**
 ```bash
   cpm clean
 ```
@@ -45,7 +53,7 @@ SYNOPSIS
 ## `publish`
 Publish a CPM project as a plugin in CPM Hub. The publish command packs the project descriptor and its packages into a `zip` file and then uploads it to the CPM Hub plugin repository. The project descriptor file name is changed in the process from `project.yaml` to `plugin.yaml`.
 
-SYNOPSIS
+**SYNOPSIS**
 ```bash
   cpm publish
 ```
