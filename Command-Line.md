@@ -7,7 +7,7 @@ $ cpm <action> [options]
 # Built-in Actions
 
 ## `create`
-Create a new CPM project. 
+Create a new CPM project. This command is intended for creating new CPM projects from scratch.
 
 **SYNOPSIS**
 ```bash
@@ -15,7 +15,7 @@ Create a new CPM project.
 ```
 
 ## `init`
-Initialize the current directory as a new CPM project.
+Initialize the current directory as a new CPM project. This command is intended for creating CPM projects from existing sources.
 
 **SYNOPSIS**
 ```bash
